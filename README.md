@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=a371f7&center=true&vCenter=true&width=595&height=44&lines=Second%20Year%20Data%20Science%20Student%20%40%20UW" alt="Typing headlines" />
+  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=5e81ac&center=true&vCenter=true&width=595&height=44&lines=A%20Second%20Year%20Data%20Science%20Student%20%40%20UW" alt="Typing headlines" />
 </p>
 
 ### 🚀 About Me
@@ -36,17 +36,3 @@
   <a href="https://kaydenceriehl.com/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 </p>
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=kmr2007&layout=compact&theme=tokyonight&title_color=5e81ac&icon_color=5e81ac&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
-</p>
-
-### 📈 Contribution Graph
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kmr2007&bg_color=00000000&color=5e81ac&line=5e81ac&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
-</p>
-
----
-<p align="center"><i>⭐️ From <a href="https://github.com/kmr2007">kmr2007</a></i></p>
