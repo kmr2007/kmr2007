@@ -11,6 +11,8 @@
 ### 🚀 About Me
 
 🌱 &nbsp;I'm currently learning **Power BI and Data Visualization**
+💬 &nbsp;Ask me about **Streamlining Processes with Microsoft VBA**
+
 
 ### 🛠️ Tech Stack
 
