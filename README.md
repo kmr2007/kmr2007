@@ -8,10 +8,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=5e81ac&center=true&vCenter=true&width=595&height=44&lines=A%20Second%20Year%20Data%20Science%20Student%20%40%20UW" alt="Typing headline: A Second Year Data Science Student @ UW" />
 </p>
 
-### 🚀 About Me
-
-🌱 &nbsp;I'm currently learning **Power BI and Data Visualization**  
-
 ### 🛠️ Tech Stack
 
 <p align="left">
